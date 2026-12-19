@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Simple Calculator",
+    "desc": "Use functions and operators to calculate two numbers.",
+    "code": "const a = 12;\nconst b = 4;\nconsole.log('Add:', a + b);\nconsole.log('Subtract:', a - b);\nconsole.log('Multiply:', a * b);\nconsole.log('Divide:', a / b);"
+  },
+  {
+    "title": "Even or Odd Checker",
+    "desc": "Use the remainder operator and a condition.",
+    "code": "const number = 17;\nif (number % 2 === 0) {\n  console.log(number + ' is even');\n} else {\n  console.log(number + ' is odd');\n}"
+  },
+  {
+    "title": "Student Marks Report",
+    "desc": "Store marks in an array and calculate the average.",
+    "code": "const marks = [78, 85, 91, 69, 88];\nconst total = marks.reduce((sum, mark) => sum + mark, 0);\nconst average = total / marks.length;\nconsole.log('Total:', total);\nconsole.log('Average:', average);"
+  },
+  {
+    "title": "Mini Shopping Bill",
+    "desc": "Use an object to store items and their prices.",
+    "code": "const cart = { notebook: 40, pen: 10, ruler: 20 };\nlet total = 0;\nfor (const item in cart) {\n  console.log(item + ': ₹' + cart[item]);\n  total += cart[item];\n}\nconsole.log('Total bill: ₹' + total);"
+  }
+]
