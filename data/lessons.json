@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Introduction to JavaScript",
+    "level": "Beginner",
+    "body": "JavaScript makes web pages interactive. HTML creates the structure, CSS styles it, and JavaScript adds behaviour. It can respond to clicks, update content and work with data.",
+    "code": "console.log('Hello, JavaScript!');\nalert('Welcome to coding!');",
+    "tip": "console.log() prints a message in the developer console."
+  },
+  {
+    "title": "Variables: let, const and var",
+    "level": "Beginner",
+    "body": "Variables store values so we can use them later. Use let when a value may change and const when you do not plan to reassign it. Prefer these over var in modern JavaScript.",
+    "code": "let score = 10;\nscore = 15;\nconst player = 'Aarav';\nconsole.log(player, score);",
+    "tip": "A const variable cannot be reassigned."
+  },
+  {
+    "title": "Data Types",
+    "level": "Beginner",
+    "body": "JavaScript values have types. Common types include string for text, number for numeric values, boolean for true or false, undefined and object.",
+    "code": "const name = 'Riya';\nconst age = 14;\nconst isLearning = true;\nconsole.log(typeof name, typeof age, typeof isLearning);",
+    "tip": "Use typeof to check a value's type."
+  },
+  {
+    "title": "Operators",
+    "level": "Beginner",
+    "body": "Operators perform actions on values. Arithmetic operators do maths, comparison operators compare values, and logical operators combine true or false conditions.",
+    "code": "const a = 8, b = 3;\nconsole.log(a + b, a * b);\nconsole.log(a > b);\nconsole.log(a > 5 && b < 5);",
+    "tip": "Use === for strict equality."
+  },
+  {
+    "title": "Conditions: if, else",
+    "level": "Beginner",
+    "body": "Conditions let your program make decisions. An if block runs when its condition is true. else if checks another condition, and else handles the remaining case.",
+    "code": "const marks = 76;\nif (marks >= 90) console.log('Excellent');\nelse if (marks >= 40) console.log('Pass');\nelse console.log('Try again');",
+    "tip": "The condition inside parentheses should evaluate to true or false."
+  },
+  {
+    "title": "Loops",
+    "level": "Beginner",
+    "body": "Loops repeat code. A for loop is useful when you know how many times to repeat. A while loop repeats as long as its condition remains true.",
+    "code": "for (let i = 1; i <= 5; i++) {\n  console.log('Count:', i);\n}",
+    "tip": "Make sure a while loop can eventually stop."
+  },
+  {
+    "title": "Functions",
+    "level": "Beginner",
+    "body": "A function is a reusable block of code. It can accept inputs called parameters and send a result back with return.",
+    "code": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(4, 6));",
+    "tip": "Call a function by writing its name followed by parentheses."
+  },
+  {
+    "title": "Arrays",
+    "level": "Intermediate",
+    "body": "An array stores a list of values in one variable. Array positions start at index 0. You can add items with push and access items using their index.",
+    "code": "const fruits = ['Apple', 'Mango'];\nfruits.push('Banana');\nconsole.log(fruits[0]);\nconsole.log(fruits.length);",
+    "tip": "The first array item is at index 0."
+  },
+  {
+    "title": "Objects",
+    "level": "Intermediate",
+    "body": "An object stores related information as key-value pairs. Read a value with dot notation or bracket notation, and update a property by assigning a new value.",
+    "code": "const student = { name: 'Aman', grade: 8 };\nconsole.log(student.name);\nstudent.grade = 9;\nconsole.log(student);",
+    "tip": "Object keys are also called properties."
+  },
+  {
+    "title": "DOM: Change a Web Page",
+    "level": "Intermediate",
+    "body": "The Document Object Model (DOM) lets JavaScript work with HTML elements. You can select an element, change its text, update styles and respond to events.",
+    "code": "// Try this in a webpage with an element whose id is 'title'\nconst heading = document.querySelector('#title');\nif (heading) heading.textContent = 'JavaScript is fun!';",
+    "tip": "DOM code runs on a web page, not in this console-only playground."
+  }
+]
