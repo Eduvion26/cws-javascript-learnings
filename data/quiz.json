@@ -1,0 +1,68 @@
+[
+  {
+    "q": "Which keyword declares a variable that can be reassigned?",
+    "options": [
+      "const",
+      "let",
+      "fixed",
+      "static"
+    ],
+    "answer": 1,
+    "why": "let allows a variable to be reassigned."
+  },
+  {
+    "q": "Which command prints a message to the console?",
+    "options": [
+      "show()",
+      "print()",
+      "console.log()",
+      "write()"
+    ],
+    "answer": 2,
+    "why": "console.log() writes output to the console."
+  },
+  {
+    "q": "What is the first index in a JavaScript array?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ],
+    "answer": 0,
+    "why": "JavaScript arrays use zero-based indexing."
+  },
+  {
+    "q": "Which value is a boolean?",
+    "options": [
+      "'true'",
+      "25",
+      "true",
+      "'hello'"
+    ],
+    "answer": 2,
+    "why": "true without quotes is a boolean value."
+  },
+  {
+    "q": "Which operator checks strict equality?",
+    "options": [
+      "=",
+      "==",
+      "===",
+      "!="
+    ],
+    "answer": 2,
+    "why": "=== compares value and type."
+  },
+  {
+    "q": "Which keyword sends a value back from a function?",
+    "options": [
+      "send",
+      "return",
+      "break",
+      "yield"
+    ],
+    "answer": 1,
+    "why": "return gives a result back to the caller."
+  }
+]
